@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/us-f-16-crashes-near-strait-of-hormuz-pilot-rescued.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T05:35:00+05:00</news:publication_date>
+      <news:title>US F-16 crashes near Strait of Hormuz, pilot rescued</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/tiger-woods-stays-bottom-after-second-round-75-in-bahamas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T05:35:00+05:00</news:publication_date>
+      <news:title>Tiger Woods stays bottom after second-round 75 in Bahamas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sindhplusmedianetwork.github.io/news/psg-stretch-ligue-1-lead-with-tenth-straight-win-despite-red.html</loc>
     <news:news>
       <news:publication>
