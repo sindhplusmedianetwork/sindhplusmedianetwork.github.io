@@ -1,1 +1,1 @@
-const SEED=[...SEED_A,...SEED_B,...SEED_C,...SEED_D,...SEED_E,...SEED_F,...SEED_G,...SEED_H,...SEED_I,...SEED_J,...SEED_K,...SEED_L,...SEED_M,...SEED_N,...SEED_O,...SEED_P,...SEED_Q,...SEED_R];
+const SEED=[...SEED_A,...SEED_B,...SEED_C,...SEED_D,...SEED_E,...SEED_F,...SEED_G,...SEED_H];
