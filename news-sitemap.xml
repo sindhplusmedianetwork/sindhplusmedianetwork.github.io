@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/passerby-killed-two-injured-in-mysterious-firing-and-traffic.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:35:00+05:00</news:publication_date>
+      <news:title>Passerby killed, two injured in mysterious firing and traffic accident in Karachi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/seven-suspects-arrested-six-of-them-injured-in-police-encoun.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:35:00+05:00</news:publication_date>
+      <news:title>Seven suspects arrested, six of them injured, in police encounters in Karachi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/rail-service-between-russia-and-crimea-suspended-after-fresh.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:35:00+05:00</news:publication_date>
+      <news:title>Rail service between Russia and Crimea suspended after fresh attacks on Kerch bridge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/imf-urges-pakistan-to-carry-out-sweeping-tax-reforms.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:35:00+05:00</news:publication_date>
+      <news:title>IMF urges Pakistan to carry out sweeping tax reforms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/snowfall-in-khyber-pakhtunkhwa-gilgit-baltistan-and-azad-kas.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:35:00+05:00</news:publication_date>
+      <news:title>Snowfall in Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Kashmir</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sindhplusmedianetwork.github.io/news/houthis-target-jetty-at-jazan-port-saudi-led-coalition-says.html</loc>
     <news:news>
       <news:publication>
