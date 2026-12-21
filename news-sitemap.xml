@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/kuwait-army-says-it-is-responding-to-enemy-drone-attacks.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T02:35:00+05:00</news:publication_date>
+      <news:title>Kuwait army says it is responding to enemy drone attacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/students-weak-in-mathematics-average-performance-only-38-per.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T02:35:00+05:00</news:publication_date>
+      <news:title>Students weak in mathematics, average performance only 38 percent</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/pakistan-assures-china-of-mining-sector-security-after-reko.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T02:35:00+05:00</news:publication_date>
+      <news:title>Pakistan assures China of mining sector security after Reko Diq attacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/pakistan-proposes-direct-karachi-male-shipping-service-to-bo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T02:35:00+05:00</news:publication_date>
+      <news:title>Pakistan proposes direct Karachi-Male shipping service to boost Maldives trade</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sindhplusmedianetwork.github.io/news/train-service-in-balochistan-suspended-for-fifth-time-this-m.html</loc>
     <news:news>
       <news:publication>
