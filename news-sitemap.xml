@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/8-out-of-every-10-pakistanis-now-earn-their-livelihood-from.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:35:00+05:00</news:publication_date>
+      <news:title>8 out of every 10 Pakistanis now earn their livelihood from the informal sector</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/case-registered-over-attack-on-assistant-commissioner-s-pa-a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:35:00+05:00</news:publication_date>
+      <news:title>Case registered over attack on assistant commissioner's PA and driver during Karachi anti-encroachment operation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/529-flights-operated-across-pakistan-again-including-173-fro.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:35:00+05:00</news:publication_date>
+      <news:title>529 flights operated across Pakistan again, including 173 from Karachi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/ppp-s-talks-have-nothing-to-do-with-provinces-says-mustafa-k.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T03:35:00+05:00</news:publication_date>
+      <news:title>PPP's talks have nothing to do with provinces, says Mustafa Kamal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sindhplusmedianetwork.github.io/news/young-man-dies-in-firing-inside-house-in-karachi-s-korangi-z.html</loc>
     <news:news>
       <news:publication>
@@ -7556,72 +7600,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T04:35:00+05:00</news:publication_date>
       <news:title>Mbappe strikes twice as Real Madrid beat Deportivo 3-0, Atletico also win</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/indonesian-hajj-mission-delegation-visits-roha-taiba-hotels.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:35:00+05:00</news:publication_date>
-      <news:title>Indonesian Hajj mission delegation visits Roha Taiba hotels and catering group</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/delegation-led-by-agha-tariq-siraj-attends-turkiye-103rd-ann.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:35:00+05:00</news:publication_date>
-      <news:title>Delegation led by Agha Tariq Siraj attends Turkiye 103rd anniversary ceremony in Lahore</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/sardar-zahoor-iqbal-honoured-in-paris-for-promoting-pakistan.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:35:00+05:00</news:publication_date>
-      <news:title>Sardar Zahoor Iqbal honoured in Paris for promoting Pakistan-France trade ties</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/vehicle-rush-builds-up-on-drop-off-lane-at-karachi-jinnah-in.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:35:00+05:00</news:publication_date>
-      <news:title>Vehicle rush builds up on drop-off lane at Karachi Jinnah International Airport</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/how-army-subedar-abdul-khaliq-earned-the-title-flying-bird-o.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:35:00+05:00</news:publication_date>
-      <news:title>How army subedar Abdul Khaliq earned the title Flying Bird of Asia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/two-friends-turn-gen-z-pickle-trend-into-an-8-million-dollar.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T03:35:00+05:00</news:publication_date>
-      <news:title>Two friends turn Gen Z pickle trend into an 8 million dollar business</news:title>
     </news:news>
   </url>
 </urlset>
