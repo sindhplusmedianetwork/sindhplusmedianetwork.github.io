@@ -12,4 +12,3 @@ User-agent: *
 Allow: /
 Sitemap: https://sindhplusmedianetwork.github.io/sitemap.xml
 Sitemap: https://sindhplusmedianetwork.github.io/news-sitemap.xml
-Sitemap: https://sindhplusmedianetwork.github.io/tools-sitemap.xml
