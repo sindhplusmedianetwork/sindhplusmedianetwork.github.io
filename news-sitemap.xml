@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/army-to-patrol-brussels-alongside-police-on-new-year-s-eve.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:35:00+05:00</news:publication_date>
+      <news:title>Army to patrol Brussels alongside police on New Year's Eve</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/france-monitors-contacts-after-measles-cases-in-basel.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:35:00+05:00</news:publication_date>
+      <news:title>France monitors contacts after measles cases in Basel</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/hackers-claim-data-of-670-000-vehicle-owners-in-france.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:35:00+05:00</news:publication_date>
+      <news:title>Hackers claim data of 670,000 vehicle owners in France</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/three-injured-as-shed-roof-collapses-during-mehndi-ceremony.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:35:00+05:00</news:publication_date>
+      <news:title>Three injured as shed roof collapses during mehndi ceremony in Kahna</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/london-event-marks-quaid-e-azam-s-150th-birth-anniversary.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T05:35:00+05:00</news:publication_date>
+      <news:title>London event marks Quaid-e-Azam's 150th birth anniversary</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sindhplusmedianetwork.github.io/news/pakistan-maritime-minister-concludes-trade-visit-to-maldives.html</loc>
     <news:news>
       <news:publication>
@@ -7237,17 +7292,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T07:35:00+05:00</news:publication_date>
       <news:title>Murphy called up as Australia face injury-hit Boxing Day Test</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/four-afghan-nationals-arrested-in-dera-ghazi-khan-for-travel.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T05:35:00+05:00</news:publication_date>
-      <news:title>Four Afghan nationals arrested in Dera Ghazi Khan for travelling without documents</news:title>
     </news:news>
   </url>
 </urlset>
