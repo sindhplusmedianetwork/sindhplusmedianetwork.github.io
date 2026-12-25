@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/several-motorways-closed-due-to-dense-fog.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T05:35:00+05:00</news:publication_date>
+      <news:title>Several Motorways Closed Due to Dense Fog</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sindhplusmedianetwork.github.io/news/oic-condemns-terror-attack-on-funeral-prayer-in-khyber.html</loc>
     <news:news>
       <news:publication>
@@ -6698,39 +6709,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T07:35:00+05:00</news:publication_date>
       <news:title>Tight Police Security in Ancholi and Surrounding Areas on Birth Anniversary of Hazrat Ali (A.S)</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/turbat-airport-upgraded-airbus-and-boeing-aircraft-will-now.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T05:35:00+05:00</news:publication_date>
-      <news:title>Turbat Airport Upgraded, Airbus and Boeing Aircraft Will Now Be Able to Land</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/israeli-prime-minister-gadi-eisenkot-holds-important-meeting.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T05:35:00+05:00</news:publication_date>
-      <news:title>Israeli Prime Minister Gadi Eisenkot Holds Important Meeting With President Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/13-rajab-birth-anniversary-of-hazrat-ali-a-s-being-observed.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T05:20:00+05:00</news:publication_date>
-      <news:title>13 Rajab: Birth Anniversary of Hazrat Ali (A.S) Being Observed Today</news:title>
     </news:news>
   </url>
 </urlset>
