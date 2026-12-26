@@ -2,13 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/rs10-million-compensation-announced-for-each-bara-attack-vic.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T07:35:00+05:00</news:publication_date>
+      <news:title>Rs10 million compensation announced for each Bara attack victim family</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sindhplusmedianetwork.github.io/news/russia-resumes-bombing-ukraine-as-christmas-ceasefire-ends.html</loc>
     <news:news>
       <news:publication>
         <news:name>Sindh Plus Media Network</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-26T06:35:00+05:00</news:publication_date>
+      <news:publication_date>2026-12-26T05:35:00+05:00</news:publication_date>
       <news:title>Russia resumes bombing Ukraine as Christmas ceasefire ends</news:title>
     </news:news>
   </url>
@@ -6071,149 +6082,6 @@
       </news:publication>
       <news:publication_date>2026-12-24T08:35:00+05:00</news:publication_date>
       <news:title>High-level deliberations complete on new provinces or empowered districts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/two-sisters-from-hunza-carry-their-brother-s-dream-into-asia.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:35:00+05:00</news:publication_date>
-      <news:title>Two sisters from Hunza carry their brother's dream into Asian MMA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/stocks-edge-lower-amid-security-concerns.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:35:00+05:00</news:publication_date>
-      <news:title>Stocks edge lower amid security concerns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/peshawar-police-tell-court-they-do-not-know-sohail-afridi-s.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:35:00+05:00</news:publication_date>
-      <news:title>Peshawar police tell court they do not know Sohail Afridi's whereabouts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/middle-east-war-has-slowed-pakistan-s-economic-recovery-imf.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:35:00+05:00</news:publication_date>
-      <news:title>Middle East war has slowed Pakistan's economic recovery, IMF says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/motorcyclist-killed-in-hit-and-run-on-karachi-s-sharea-faisa.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:35:00+05:00</news:publication_date>
-      <news:title>Motorcyclist killed in hit-and-run on Karachi's Sharea Faisal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/two-suspects-arrested-after-police-encounter-near-murad-memo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:35:00+05:00</news:publication_date>
-      <news:title>Two suspects arrested after police encounter near Murad Memon Goth</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/boy-and-girl-injured-in-two-firing-incidents-in-karachi.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:35:00+05:00</news:publication_date>
-      <news:title>Boy and girl injured in two firing incidents in Karachi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/fire-breaks-out-at-animal-enclosure-in-karachi-s-bhains-colo.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T07:35:00+05:00</news:publication_date>
-      <news:title>Fire breaks out at animal enclosure in Karachi's Bhains Colony</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/london-hostage-recovered-five-men-jailed-for-31-years.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:35:00+05:00</news:publication_date>
-      <news:title>London hostage recovered, five men jailed for 31 years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/blizzard-and-flood-warnings-across-35-us-states-flights-disr.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:35:00+05:00</news:publication_date>
-      <news:title>Blizzard and flood warnings across 35 US states, flights disrupted</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/england-s-robinson-calls-rise-to-top-of-test-bowling-ranking.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:35:00+05:00</news:publication_date>
-      <news:title>England's Robinson calls rise to top of Test bowling rankings surreal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/ronaldo-scores-as-al-nassr-beat-al-ahli-to-win-saudi-super-c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:35:00+05:00</news:publication_date>
-      <news:title>Ronaldo scores as Al Nassr beat Al Ahli to win Saudi Super Cup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://sindhplusmedianetwork.github.io/news/england-bowler-carse-reprimanded-by-cricket-regulator.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Sindh Plus Media Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T06:35:00+05:00</news:publication_date>
-      <news:title>England bowler Carse reprimanded by cricket regulator</news:title>
     </news:news>
   </url>
 </urlset>
