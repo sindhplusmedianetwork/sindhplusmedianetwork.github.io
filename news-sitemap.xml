@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/quaid-e-azam-s-birthday-will-be-celebrated-like-august-14-an.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:35:00+05:00</news:publication_date>
+      <news:title>Quaid-e-Azam's Birthday Will Be Celebrated Like August 14 and March 23, Says Pakistan's Ambassador</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://sindhplusmedianetwork.github.io/news/david-warner-responds-to-criticism-over-his-psl-contract.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Sindh Plus Media Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T06:35:00+05:00</news:publication_date>
+      <news:title>David Warner Responds to Criticism Over His PSL Contract</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://sindhplusmedianetwork.github.io/news/pakistani-community-in-paris-marks-quaid-e-azam-s-150th-birt.html</loc>
     <news:news>
       <news:publication>
